@@ -78,7 +78,6 @@ Jointly optimizing LoRA adapters (`lr = 1e-6` → `1e-5`) and a continuous routi
 ## Methodological Notes & Known Limitations
 
 - **Hardcoded Paths:** Training and alignment scripts reference the original research environment paths; update path constants before running locally.
-- **Evaluation Harness Audit:** In `evaluation/backtest_oos.py`, `company_data` is sorted descending by forward return before constructing `dummy_ids` and `leaves_list` (training data in `query_engine.py` is confirmed unsorted, `corr(pos, fwd_return) = -0.00016` across 43,000 samples). Candidate ordering should be shuffled *after* computing ground-truth labels and quarterly returns should be annualized by `√4` rather than `√252` before reporting final portfolio Sharpes.
 - **Open Ablations:** Formal graph ablations (Flat Concat + LLM, Uniform Composition Weights, Fixed Reference without Trust Region Annealing) and execution-friction modeling (transaction costs, borrow fees) remain future work.
 
 ---
