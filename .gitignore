@@ -1,0 +1,37 @@
+# Data & Binary Artifacts (never commit proprietary datasets or checkpoints)
+*.parquet
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.josnl
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.log
+physionet2012/
+data/
+datasets/
+checkpoints/
+lightning_logs/
+notebooks/
+
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
